@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="weatherAnimation"></div>
+
+    <div class="app">
+
+        <h1>Weather App</h1>
+
+        <button id="unitToggle">Switch °C / °F</button>
+
+        <div class="search">
+
+            <input type="text" id="cityInput" placeholder="Enter a city...">
+
+            <ul id="suggestions"></ul>
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+            <button id="locationBtn">
+                📍 My location
+            </button>
+
+
+
+        </div>
+
+        <div class="weather">
+
+            <h2 id="cityName">Search for a city</h2>
+
+            <p id="temperature"></p>
+
+            <img id="weatherIcon">
+
+            <p id="description"></p>
+
+        </div>
+
+        <p id="loader" class="loader">Loading...</p>
+
+        <div id="forecast">
+
+            <h3>5 Day Forecast</h3>
+
+            <div id="forecastContainer"></div>
+
+        </div>
+
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
