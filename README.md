@@ -56,13 +56,6 @@ WeatherApp/
 - `config.js` and `.env` are excluded from version control to avoid publishing secrets.
 - This is a front-end only project, so no package installation is required.
 
-## Future Improvements
-
-- Better error handling for API and geolocation failures
-- Loader and empty-state refinements
-- Accessibility improvements
-- Deploy to GitHub Pages or Netlify
-
 ## License
 
 This project is available for personal and educational use.
